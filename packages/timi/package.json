@@ -1,0 +1,13 @@
+{
+  "name": "timi-rpc",
+  "version": "0.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    
+  },
+  "keywords": [],
+  "author": "Nanasi",
+  "license": "MIT",
+  "type": "module"
+}
